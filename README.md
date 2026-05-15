@@ -43,29 +43,6 @@ Model:
 
 ---
 
-# Project Structure
-
-backend/
-├── app.py
-├── requirements.txt
-│
-├── modules/
-│   ├── fake_detector.py
-│   ├── political_bias_detector.py
-│   ├── clickbait_detector.py
-│   ├── text_features.py
-│   ├── token_highlighter.py
-│   └── news_analyzer.py
-│
-├── routes/
-│   ├── __init__.py
-│   └── analyze.py
-│
-└── utils/
-    └── helpers.py
-
----
-
 # Requirements
 
 - Python 3.10+
@@ -79,7 +56,7 @@ backend/
 ## 1. Clone Repository
 
 ```bash
-git clone YOUR_REPO_URL
+git clone https://github.com/s3amridh0/nlp-api
 ```
 
 ```bash
@@ -326,17 +303,3 @@ The API response is designed for the React frontend:
 - First startup is slower because models download automatically.
 - CPU inference works fine but GPU is recommended for faster inference.
 - Attention-based token highlighting is approximate and not perfect explainability.
-
----
-
-# Future Improvements
-
-- SHAP explainability
-- Integrated gradients
-- Multi-language support
-- News source credibility scoring
-- RAG-based fact verification
-- Article URL scraping
-- Multi-modal analysis (image + text)
-
----
