@@ -1,0 +1,31 @@
+# Python Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments (Standard names)
+venv/
+env/
+.env/
+bin/
+lib/
+include/
+share/
+pyvenv.cfg
+
+# Your specific "copy" artifacts
+* (copy)/
+* (copy)
+
+# Environment variables / Secrets (VERY IMPORTANT for your HF Token)
+.env
+.flaskenv
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Large Model weights (if you download them locally)
+*.bin
+*.pt
+*.pth
